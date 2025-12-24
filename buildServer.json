@@ -1,0 +1,19 @@
+{
+	"name": "xcode build server",
+	"version": "0.2",
+	"bspVersion": "2.0",
+	"languages": [
+		"c",
+		"cpp",
+		"objective-c",
+		"objective-cpp",
+		"swift"
+	],
+	"argv": [
+		"/opt/homebrew/bin/xcode-build-server"
+	],
+	"workspace": "/Users/deepprakashgoyal/Developer/mac-apps/snake-game/snake-game.xcodeproj/project.xcworkspace",
+	"build_root": "/Users/deepprakashgoyal/Library/Developer/Xcode/DerivedData/snake-game-bfwukfgolaqztkbzzweiognjzkok",
+	"scheme": "snake-game",
+	"kind": "xcode"
+}
